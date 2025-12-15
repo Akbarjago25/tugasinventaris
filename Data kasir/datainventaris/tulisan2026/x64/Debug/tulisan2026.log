@@ -1,0 +1,3 @@
+﻿  main.cpp
+E:\Data kasir\datainventaris\tulisan2026\main.cpp(15,17): warning C4309: 'initializing': truncation of constant value
+  tulisan2026.vcxproj -> E:\Data kasir\datainventaris\x64\Debug\tulisan2026.exe
